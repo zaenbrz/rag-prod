@@ -1,0 +1,50 @@
+# Core dependencies for RAG Production system
+# Python 3.12
+
+# PDF parsing and OCR
+PyMuPDF==1.23.8
+pytesseract==0.3.10
+Pillow==10.2.0
+
+# Word document parsing
+python-docx==1.1.0
+
+# Vector database
+pinecone-client==5.0.1
+
+# API calls
+httpx==0.26.0
+requests==2.31.0
+huggingface-hub==0.20.3
+docx2txt==0.8
+
+# LLM and reranking APIs
+groq==0.4.2
+cohere==5.20.7
+
+# LangChain integrations
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-core==0.3.18
+langchain-pinecone==0.2.0
+langchain-groq==0.2.0
+langchain-cohere==0.3.1
+
+# BM25 for hybrid search
+rank-bm25==0.2.2
+
+# API framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+python-multipart==0.0.9
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Streamlit UI
+streamlit==1.31.1
+
+# Utilities
+numpy==1.26.4
+tiktoken==0.6.0
